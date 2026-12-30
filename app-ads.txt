@@ -250,3 +250,6 @@ nexverse.ai, 24397, RESELLER
 adgrid.io, 38725, RESELLER
 triplelift.com, 14987, DIRECT, 6c33edb13117fd86
 triplelift.com, 14987-EB, RESELLER, 6c33edb13117fd86
+apricotads.io, 5625a8379fe60796, DIRECT
+video.unrulymedia.com, 3890682751, RESELLER
+Media.net, 8CU47MDK1, RESELLER
